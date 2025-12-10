@@ -1,0 +1,5 @@
+{
+  "name": "연간 소득 분석기",
+  "description": "CSV 데이터를 사용하여 연도별 및 직업별 연간 소득 추세를 분석하고, 시각화 및 AI 기반 통찰력을 제공하는 포괄적인 도구입니다.",
+  "requestFramePermissions": []
+}
